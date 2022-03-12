@@ -1,10 +1,4 @@
----
-title: End-to-end tutorial
-description: Go from nothing, to having an NFT pinned on Pinata in just a few minutes.
-date: 2022-03-12
----
-
-# End-to-end tutorial
+# Tutorial
 
 ## Prerequisites
 
